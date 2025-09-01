@@ -1,5 +1,7 @@
 This document outlines how union leaders/activists can use DeLorean Parking Lot techniques to promote creative and critical thinking.
-Background
+
+**Background**
+
 The premise behind the DeLorean Parking Lot is to promote innovative idea sharing that envision future solutions, regardless of whether there are contemporary feasibility constraints. In the case of union activism, individuals and groups can reflect on ideas for the future of the labour movement, whether at the local level or beyond, in a manner that encourages engagement.
 
 **Mailbox Method**
