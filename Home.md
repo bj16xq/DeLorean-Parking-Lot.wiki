@@ -9,8 +9,13 @@ The DeLorean Parking Lot (DPL) method refers to strategies that encourage democr
 The DPL model can be applied to education, research, organizational change, and community engagement.
 
 See the subsections for guides on implementing the model in various contexts:
+
 DPL for Education
+
 DPL for Co-curriculars
+
 DPL for Research
+
 DPL for Organizations
+
 DPL for Unions
