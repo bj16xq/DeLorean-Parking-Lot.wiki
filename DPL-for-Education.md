@@ -1,12 +1,12 @@
 This document outlines how educators can use DeLorean Parking Lot techniques to promote creative and critical thinking.
 
-Background
+**Background**
 
 DPL activities are designed to promote innovative idea sharing that envision future solutions, regardless of whether there are contemporary feasibility constraints. 
 
 In the case of pedagogy, students will reflect on ideas for the future in a manner that applies course knowledge.
 
-Time Capsule Method
+**Time Capsule Method**
 
 1. Plan for an activity in which students will be discussing how to apply course knowledge to create new ideas (e.g., a new family literacy program in a course on family literacy).
 
